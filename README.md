@@ -18,7 +18,7 @@ Rishi is a vulnerability researcher and threat intelligence specialist in London
 | Metric | Count |
 |---|---|
 | Nuclei templates | 950+ |
-| CVEs disclosed | 96 (17 Critical / 49 High) |
+| CVEs disclosed | 98 (18 Critical / 50 High) |
 | Conference talks | 20+ |
 | Government and CERT citations | 10+ |
 
