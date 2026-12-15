@@ -75,9 +75,11 @@ function heroStat(data, re) {
 }
 
 function buildRows(data) {
-  const flagship = (data.projects ?? []).find((p) => p.name === 'rxerium-templates');
+  const projects = data.projects ?? [];
+  const flagship = projects.find((p) => p.name === 'rxerium-templates');
   const templates = flagship?.stats?.templates ?? heroStat(data, /nuclei/i) ?? '950+';
-  const upstreamPRs = flagship?.stats?.mergedUpstreamPRs ?? null;
+  const upstream = projects.find((p) => p.stats?.mergedUpstreamPRs != null);
+  const upstreamPRs = upstream?.stats?.mergedUpstreamPRs ?? null;
 
   const cves = data.cves?.summary ?? {};
   const speaking = data.speaking?.summary ?? {};
