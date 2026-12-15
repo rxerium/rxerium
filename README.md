@@ -4,13 +4,13 @@
 	</a>
 </p>
 
-Vulnerability researcher and threat intelligence specialist whose detection research is trusted by governments, national cyber authorities and law enforcement.
+Rishi is a vulnerability researcher and threat intelligence specialist working at The Shadowserver Foundation. His detection research is trusted by governments, national cyber authorities and law enforcement across North America, Europe and Asia.
 
-Rishi has briefed the UK Government on risks to critical infrastructure and the software supply chain, and has spoken at DEF CON, BSides, BlackHat SecTor and OWASP London.
+He has briefed the UK Government on risks to critical infrastructure and the software supply chain, and has also spoken at DEF CON, BSides, BlackHat and OWASP events on his research in the space.
 
-He builds open-source detection and reconnaissance tooling, and creates educational content and events for defenders worldwide.
+In his spare time he likes building open-source detection and reconnaissance workflows, and creates educational content and events for defenders worldwide.
 
-His background spans enterprise IT, endpoint security, compliance, and infrastructure.
+His broader background spans enterprise IT, endpoint security, compliance, and infrastructure.
 
 ### Open Source
 
