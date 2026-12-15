@@ -15,6 +15,8 @@ import { resolve } from 'node:path';
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 
+const MIRROR = 'https://rxerium.github.io/rxerium.com';
+
 // Curated "top" list, in display order. `match` is tested against the
 // engagement's event name. Entries with no match on the site are skipped.
 const TOP_EVENTS = [
@@ -42,6 +44,16 @@ async function get(url) {
   const res = await fetch(url, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`${url} -> HTTP ${res.status}`);
   return res.text();
+}
+
+// GitHub runners egress from datacenter IPs that Cloudflare may block, so
+// try each candidate URL in turn (API route, static path, github.io mirror).
+async function getFirst(urls) {
+  let last;
+  for (const u of urls) {
+    try { return await get(u); } catch (e) { last = e; console.log(`${e.message}; trying next...`); }
+  }
+  throw last;
 }
 
 const year = (d) => String(d ?? '').slice(0, 4);
@@ -82,8 +94,8 @@ function replaceBlock(text, name, inner) {
 
 async function main() {
   const { readme, site } = args();
-  const about = JSON.parse(await get(`${site}/data/about.json`));
-  const postsJs = await get(`${site}/data/blog-posts.js`);
+  const about = JSON.parse(await getFirst([`${site}/api/about`, `${site}/data/about.json`, `${MIRROR}/data/about.json`]));
+  const postsJs = await getFirst([`${site}/data/blog-posts.js`, `${MIRROR}/data/blog-posts.js`]);
   const posts = JSON.parse(postsJs.slice(postsJs.indexOf('['), postsJs.lastIndexOf(']') + 1));
 
   const speaking = buildSpeaking(about);
