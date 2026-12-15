@@ -20,15 +20,18 @@ His broader background spans enterprise IT, endpoint security, compliance, and i
 
 ### Speaking Engagements
 
+<!-- SPEAKING:START -->
 - **DEF CON 34** (2026) — Recon Village talk and two Social Engineering Village workshops (Zero Day Hire)
-- **DEF CON 33** (2025) — Red Team Village: DNS OSINT Techniques for Product and Service Discovery
+- **DEF CON 33** (2025) — DNS OSINT Techniques for Product and Service Discovery
 - **BlackHat SecTor, Toronto** (2026) — Ghost in the Hiring Machine
 - **BSides Las Vegas** (2026) — Ghost in the Hiring Machine
 - **OWASP London** (2026) — DNS OSINT Techniques for Product and Service Discovery
 - **UK Government** (2025) — security research briefing
+<!-- SPEAKING:END -->
 
 ### Research & Blogs
 
+<!-- RESEARCH:START -->
 - [Agentic AI Attack Frameworks in the Wild: What Our Scans and Honeypots Show](https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/)
 - [Project Discovery Interview](https://projectdiscovery.io/blog/community-spotlight-rishi-rxerium)
 - [Detecting OpenClaw Gateways with Nuclei over mDNS](https://rxerium.com/posts/hunting-exposed-openclaw-instances-with-nuclei/)
@@ -37,6 +40,7 @@ His broader background spans enterprise IT, endpoint security, compliance, and i
 - [Internal Security Detection Through SafeBase Trust Centres](https://rxerium.com/posts/internal-security-detection/)
 - [Ethical Implications of OSINT in Personal Data Collection](https://www.osint.uk/content/ethical-implications-of-osint-in-personal-data-collection)
 - [Fishing for Phishing with Nuclei Templates](https://projectdiscovery.io/blog/phishing-templates)
+<!-- RESEARCH:END -->
 
 ### Connect
 
