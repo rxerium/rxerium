@@ -14,12 +14,13 @@ Rishi is a vulnerability researcher and threat intelligence specialist in London
 
 ### Talks
 
-- **UK Parliament** — briefing on vulnerability research and supply chain security
-- **DEF CON 34** — Recon Village talk and two Social Engineering Village workshops
-- **DEF CON 33** — Red Team Village: DNS OSINT Techniques for Product and Service Discovery
-- **SecTor Toronto** — Ghost in the Hiring Machine
-- **OWASP London** — DNS OSINT Techniques for Product and Service Discovery
-- **BSides** — Budapest, Prague, Luxembourg, Las Vegas, Cymru, Porto and more
+- **DEF CON 34** (2026) — Recon Village talk and two Social Engineering Village workshops (Zero Day Hire)
+- **DEF CON 33** (2025) — Red Team Village: DNS OSINT Techniques for Product and Service Discovery
+- **BlackHat SecTor, Toronto** (2026) — Ghost in the Hiring Machine
+- **BSides Las Vegas** (2026) — Ghost in the Hiring Machine
+- **BSides Budapest** (2026) — From Manual Hunt to Mass Detection: Weaponising Nuclei Against Phishing; AI-Driven Vulnerability Apocalypse roundtable
+- **OWASP London** (2026) — DNS OSINT Techniques for Product and Service Discovery
+- **UK Government** (2025) — security research briefing
 
 ### Research & Blogs
 
