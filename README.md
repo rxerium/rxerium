@@ -4,7 +4,13 @@
 	</a>
 </p>
 
-Rishi is a vulnerability researcher and threat intelligence specialist in London, working on detection research — Nuclei templates and internet-wide scans — cited or adopted by national cyber authorities and CERT teams.
+Vulnerability researcher and threat intelligence specialist whose detection research is trusted by governments, national cyber authorities and law enforcement.
+
+Rishi has briefed the UK Government on risks to critical infrastructure and the software supply chain, and has spoken at DEF CON, BSides, BlackHat SecTor and OWASP London.
+
+He builds open-source detection and reconnaissance tooling, and creates educational content and events for defenders worldwide.
+
+His background spans enterprise IT, endpoint security, compliance, and infrastructure.
 
 ### Open Source
 
@@ -12,13 +18,12 @@ Rishi is a vulnerability researcher and threat intelligence specialist in London
 - **OWASP Member** — contributor to Amass; supported the Amass workshop at DEF CON 33
 - Detection scripts adopted by national CERT teams
 
-### Talks
+### Speaking Engagements
 
 - **DEF CON 34** (2026) — Recon Village talk and two Social Engineering Village workshops (Zero Day Hire)
 - **DEF CON 33** (2025) — Red Team Village: DNS OSINT Techniques for Product and Service Discovery
 - **BlackHat SecTor, Toronto** (2026) — Ghost in the Hiring Machine
 - **BSides Las Vegas** (2026) — Ghost in the Hiring Machine
-- **BSides Budapest** (2026) — From Manual Hunt to Mass Detection: Weaponising Nuclei Against Phishing; AI-Driven Vulnerability Apocalypse roundtable
 - **OWASP London** (2026) — DNS OSINT Techniques for Product and Service Discovery
 - **UK Government** (2025) — security research briefing
 
