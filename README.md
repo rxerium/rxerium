@@ -48,6 +48,7 @@ His broader background spans enterprise IT, endpoint security, compliance, and i
 - **X**: [@rxerium](https://x.com/rxerium)
 - **Bluesky**: [@rxerium.com](https://bsky.app/profile/rxerium.com)
 - **Mastodon**: [@rxerium@infosec.exchange](https://infosec.exchange/@rxerium)
+- **Signal**: [message me](https://signal.me/#eu/0Qd68U1ivXNdWCF4hf70UYFo7tB0w-GQqFpYcyV6-yr4exn2SclB6bFeP7wTAxQw)
 - **PGP**: [public key](misc/email_PGP.md) — rishi@rxerium.com
 
 <p align="left">
