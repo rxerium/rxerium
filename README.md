@@ -32,14 +32,13 @@ His broader background spans enterprise IT, endpoint security, compliance, and i
 ### Research & Blogs
 
 <!-- RESEARCH:START -->
-- [Agentic AI Attack Frameworks in the Wild: What Our Scans and Honeypots Show](https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/)
-- [Project Discovery Interview](https://projectdiscovery.io/blog/community-spotlight-rishi-rxerium)
-- [Detecting OpenClaw Gateways with Nuclei over mDNS](https://rxerium.com/posts/hunting-exposed-openclaw-instances-with-nuclei/)
-- [Detecting Salesloft Drift through DNS OSINT Techniques](https://rxerium.com/posts/dns-osint-techniques/)
-- [Detection for CVE-2025-8875 & CVE-2025-8876](https://rxerium.com/posts/detection-for-cve-2025-8875-and-cve-2025-8876/)
-- [Internal Security Detection Through SafeBase Trust Centres](https://rxerium.com/posts/internal-security-detection/)
-- [Ethical Implications of OSINT in Personal Data Collection](https://www.osint.uk/content/ethical-implications-of-osint-in-personal-data-collection)
-- [Fishing for Phishing with Nuclei Templates](https://projectdiscovery.io/blog/phishing-templates)
+- (shadowserver.org) [Agentic AI Attack Frameworks in the Wild: What Our Scans and Honeypots Show](https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/)
+- (projectdiscovery.io) [Project Discovery Interview](https://projectdiscovery.io/blog/community-spotlight-rishi-rxerium)
+- (rxerium.com) [Detecting OpenClaw Gateways with Nuclei over mDNS](https://rxerium.com/posts/hunting-exposed-openclaw-instances-with-nuclei/)
+- (rxerium.com) [Detecting Salesloft Drift through DNS OSINT Techniques](https://rxerium.com/posts/dns-osint-techniques/)
+- (rxerium.com) [Internal Security Detection Through SafeBase Trust Centres](https://rxerium.com/posts/internal-security-detection/)
+- (osint.uk) [Ethical Implications of OSINT in Personal Data Collection](https://www.osint.uk/content/ethical-implications-of-osint-in-personal-data-collection)
+- (projectdiscovery.io) [Fishing for Phishing with Nuclei Templates](https://projectdiscovery.io/blog/phishing-templates)
 <!-- RESEARCH:END -->
 
 ### Connect

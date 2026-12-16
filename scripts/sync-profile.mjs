@@ -28,6 +28,9 @@ const TOP_EVENTS = [
   { match: /UK Government/i, label: 'UK Government' },
 ];
 
+// Posts on the site that are deliberately left off the README.
+const EXCLUDED_POSTS = new Set(['detection-for-cve-2025-8875-and-cve-2025-8876']);
+
 function args() {
   const o = { site: 'https://rxerium.com' };
   for (let i = 2; i < process.argv.length; i++) {
@@ -80,8 +83,12 @@ function buildSpeaking(about) {
 
 function buildResearch(posts, site) {
   return posts
-    .filter((p) => !p.hidden && !p.draft)
-    .map((p) => `- [${p.title}](${p.externalUrl || `${site}/posts/${p.slug}/`})`)
+    .filter((p) => !p.hidden && !p.draft && !EXCLUDED_POSTS.has(p.slug))
+    .map((p) => {
+      const url = p.externalUrl || `${site}/posts/${p.slug}/`;
+      const domain = new URL(url).hostname.replace(/^www\./, '');
+      return `- (${domain}) [${p.title}](${url})`;
+    })
     .join('\n');
 }
 
