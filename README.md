@@ -44,7 +44,7 @@ His broader background spans enterprise IT, endpoint security, compliance, and i
 ### Connect
 
 - **Website**: [rxerium.com](https://rxerium.com)
-- **Onion**: [5pql3f…mthr7gid.onion](http://5pql3fdrpnr6zntaovlli3qiziwzogdd7ms4jmw2ku6ajcp2mthr7gid.onion/) (Tor)
+- **Onion**: [rxeriumezx…ygd6yd.onion](http://rxeriumezxnboivi5g46r6oxcomwledgbswxifnwopo5qzweesygd6yd.onion/) (Tor)
 - **X**: [@rxerium](https://x.com/rxerium)
 - **Bluesky**: [@rxerium.com](https://bsky.app/profile/rxerium.com)
 - **Mastodon**: [@rxerium@infosec.exchange](https://infosec.exchange/@rxerium)
